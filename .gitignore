@@ -1,0 +1,51 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python env files
+.env
+.env.*
+
+# Logs
+*.log
+
+node_modules/
+.next/
+out/
+build/
+
+# Vercel
+.vercel/
+
+# Next config temp
+next-env.d.ts
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+*.pt
+*.pth
+*.h5
+*.onnx
+*.mp4
+*.avi
+*.wav
+*.jpg
+*.png
+
+.cache/
+dist/
+coverage/
+
+.v0-trash/
+.snowflake/
